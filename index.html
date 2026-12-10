@@ -20,40 +20,26 @@ td,th,.cell{line-height:1.7}
 input[type=color]{-webkit-appearance:none;border:none;padding:0;cursor:pointer;background:none}
 input[type=color]::-webkit-color-swatch-wrapper{padding:0}
 input[type=color]::-webkit-color-swatch{border:1px solid rgba(0,0,0,.15);border-radius:8px}
-@page{size:A4 portrait;margin:8mm}
+@page{size:A4 portrait;margin:0}
 @media print{
-html,body{background:#fff!important;width:auto!important;height:auto!important;margin:0!important;padding:0!important;min-height:0!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
-.no-print{display:none!important}
-*{box-shadow:none!important}
-#printRoot{max-width:none!important;width:100%!important;margin:0!important;padding:0!important;page-break-after:avoid;break-after:avoid;page-break-inside:avoid;break-inside:avoid}
-.et{border:none!important;background:none!important;padding:0!important}
-header{background:#065f46!important;color:#fff!important;padding:8px 12px!important;margin-bottom:6px!important;border-radius:8px!important;flex-direction:row!important;align-items:center!important}
-header .w-full{width:100%!important}
-header h1{font-size:16px!important;line-height:1.3!important}
-header p,header .inline-block{font-size:10px!important;line-height:1.3!important}
-section.grid{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:6px!important;margin-bottom:6px!important}
-section.grid>div{padding:6px 10px!important;border-radius:8px!important}
-section.grid h2{font-size:15px!important;margin-top:0!important;line-height:1.3!important}
-section.grid p{font-size:9px!important;margin-top:1px!important;line-height:1.3!important}
-section.bg-white{padding:6px 8px!important;margin-bottom:6px!important;border-radius:8px!important}
-section.bg-white h3{font-size:10px!important}
-#catSummary{gap:4px!important}
-.cat-badge{font-size:9px!important;padding:2px 7px!important;gap:4px!important;white-space:nowrap!important;line-height:1.3!important}
-#catSummary .cat-badge{border-radius:8px!important}
+*{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}
+html{height:100vh!important}
+html{background:#f1f5f9!important;margin:0!important;padding:0!important;overflow:hidden!important}
+body{background:#f1f5f9!important;width:210mm!important;margin:0 auto!important;padding:0!important;min-height:0!important;overflow:hidden!important}
+body{height:100vh!important;display:flex!important;align-items:center!important;justify-content:center!important}
+.no-print,.print-hide{display:none!important}
+#printRoot{width:1152px!important;max-width:none!important;margin:0!important;flex:0 0 auto!important;zoom:.689;padding:24px 32px!important;box-sizing:border-box;page-break-inside:avoid;break-inside:avoid;transform-origin:top left}
+.et{border:none!important;background:none!important;padding:0!important;outline:none!important}
+header{flex-direction:row!important;align-items:center!important}
+header .w-full{width:75%!important}
+section.grid{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+#tableSec{background:transparent!important;border:none!important;border-radius:0!important;overflow:visible!important;box-shadow:none!important}
 .overflow-x-auto{overflow:visible!important}
-section.overflow-hidden{border-radius:8px!important;overflow:visible!important}
-section.overflow-hidden>div:first-child{padding:5px 10px!important}
-section.overflow-hidden h3{font-size:12px!important}
-#shownBadge{font-size:9px!important;padding:1px 8px!important}
-table{width:100%!important;font-size:10px!important}
-thead tr{font-size:9px!important}
-th,td{border:1px solid #cbd5e1!important;padding:3px 6px!important;line-height:1.3!important}
-tbody{font-size:10px!important}
-tbody tr{page-break-inside:avoid;break-inside:avoid}
-.cell{padding:0!important;display:inline!important;background:none!important;outline:none!important}
-tfoot td{font-size:12px!important;padding:5px 8px!important}
-footer{margin-top:6px!important;padding:5px 8px!important;border-radius:8px!important}
-footer p{font-size:9px!important;line-height:1.3!important}
+thead tr{background:transparent!important;border:none!important}
+tbody td{padding-top:16px!important;padding-bottom:16px!important}
+thead th{padding-top:16px!important;padding-bottom:16px!important}
+tbody tr{background:#fff!important;page-break-inside:avoid;break-inside:avoid}
+.cell{padding:2px 6px!important;background:none!important;outline:none!important}
 }
 </style>
 </head>
@@ -91,7 +77,7 @@ footer p{font-size:9px!important;line-height:1.3!important}
 </section>
 
 <!-- ক্যাটাগরি সারসংক্ষেপ -->
-<section class="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200 shadow-sm mb-6">
+<section class="print-hide bg-white rounded-2xl p-4 sm:p-5 border border-slate-200 shadow-sm mb-6">
   <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
     <h3 class="text-sm font-bold text-slate-700">ক্যাটাগরি অনুযায়ী মোট হিসাব <span class="no-print text-xs text-slate-400 font-normal">(ফিল্টার করতে ক্লিক করুন)</span></h3>
     <button onclick="openCatModal()" class="no-print text-xs font-semibold text-purple-600 hover:underline">+ নতুন ক্যাটাগরি ও কালার</button>
@@ -128,8 +114,8 @@ footer p{font-size:9px!important;line-height:1.3!important}
 </section>
 
 <!-- টেবিল -->
-<section class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
-  <div class="px-5 py-3.5 border-b border-slate-200 flex flex-wrap justify-between items-center gap-2 bg-slate-50">
+<section id="tableSec" class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+  <div class="print-hide px-5 py-3.5 border-b border-slate-200 flex flex-wrap justify-between items-center gap-2 bg-slate-50">
     <h3 class="font-bold text-base sm:text-lg">খরচের বিস্তারিত তালিকা <span class="no-print text-xs text-slate-500 font-normal hidden sm:inline">(ঘরে ক্লিক করে এডিট, Enter চাপলে সেভ)</span></h3>
     <span id="shownBadge" class="text-xs font-semibold bg-emerald-100 text-emerald-800 px-3 py-1 rounded-full"></span>
   </div>
@@ -140,17 +126,17 @@ footer p{font-size:9px!important;line-height:1.3!important}
         <th class="py-3 px-3 text-center w-48">ক্যাটাগরি</th><th class="py-3 px-4 text-right w-36">পরিমাণ</th><th class="no-print py-3 px-3 text-center w-28">অ্যাকশন</th>
       </tr></thead>
       <tbody id="tbody" class="divide-y divide-slate-200 text-sm sm:text-base"></tbody>
-      <tfoot><tr class="bg-emerald-50 font-bold border-t-2 border-emerald-300">
+      <tfoot class="print-hide"><tr class="bg-emerald-50 font-bold border-t-2 border-emerald-300">
         <td colspan="4" id="footLabel" class="py-4 px-4 text-right text-base sm:text-lg"></td>
         <td id="footTotal" class="py-4 px-4 text-right text-lg sm:text-xl text-emerald-800 whitespace-nowrap"></td><td class="no-print"></td>
       </tr></tfoot>
     </table>
   </div>
-  <div id="emptyState" class="hidden py-12 text-center"><p class="text-slate-500">কোনো খরচের তথ্য পাওয়া যায়নি।</p>
+  <div id="emptyState" class="print-hide hidden py-12 text-center"><p class="text-slate-500">কোনো খরচের তথ্য পাওয়া যায়নি।</p>
     <button onclick="resetFilters()" class="mt-3 text-sm font-semibold text-emerald-600 underline">ফিল্টার রিসেট করুন</button></div>
 </section>
 
-<footer class="mt-6 bg-white/80 rounded-2xl p-4 border border-slate-200 text-center"><p id="footNote" class="text-xs sm:text-sm text-slate-600"></p></footer>
+<footer class="print-hide mt-6 bg-white/80 rounded-2xl p-4 border border-slate-200 text-center"><p id="footNote" class="text-xs sm:text-sm text-slate-600"></p></footer>
 </div>
 
 <!-- ক্যাটাগরি ম্যানেজার -->
@@ -207,14 +193,15 @@ footer p{font-size:9px!important;line-height:1.3!important}
 <div id="toast" class="no-print hidden fixed bottom-5 right-5 bg-slate-900 text-white text-sm font-medium px-4 py-3 rounded-xl shadow-md z-[70]"></div>
 
 <!-- ডিফল্ট ডাটা (HTML সেভ করলে এই অংশ আপডেট হয়) -->
-<script id="seedData" type="application/json">{"stamp":2,"categories":[
+<script id="seedData" type="application/json">{"stamp":3,"categories":[
 {"id":"cat_medical","name":"মেডিকেল ও টেস্ট","color":"#059669"},
 {"id":"cat_police","name":"পুলিশ ক্লিয়ারেন্স","color":"#0284c7"},
 {"id":"cat_transport","name":"যাতায়াত ও ভাড়া","color":"#0d9488"},
 {"id":"cat_bmet","name":"BMET ও ফিংগারপ্রিন্ট","color":"#7c3aed"},
 {"id":"cat_bank","name":"ব্যাংক ও মানি এক্সচেঞ্জ","color":"#2563eb"},
 {"id":"cat_shopping","name":"মার্কেটিং ও লাগেজ","color":"#db2777"},
-{"id":"cat_visa","name":"পাসপোর্ট ও ভিসা","color":"#d97706","visa":true}],
+{"id":"cat_visa","name":"পাসপোর্ট ও ভিসা","color":"#d97706","visa":true},
+{"id":"cat_tasher","name":"Tasher Fingerprint","color":"#16a34a"}],
 "expenses":[
 {"id":1,"date":"৩০/০৮/২০২৬","desc":"মেডিকেল খরচ","amount":15000,"categoryId":"cat_medical"},
 {"id":2,"date":"০২/০৯/২০২৬","desc":"পুলিশ ক্লিয়ারেন্স","amount":2000,"categoryId":"cat_police"},
@@ -226,13 +213,13 @@ footer p{font-size:9px!important;line-height:1.3!important}
 {"id":8,"date":"৩০/০৯/২০২৬","desc":"BMET Prenent Fee","amount":1500,"categoryId":"cat_bmet"},
 {"id":9,"date":"৩০/০৯/২০২৬","desc":"BMET ২৪/২৫/৩০ ভাড়া বাবদ খরচ","amount":2500,"categoryId":"cat_transport"},
 {"id":10,"date":"১১/১০/২০২৬","desc":"পুলিশ ক্লিয়ারেন্স জমায় ভাড়া","amount":500,"categoryId":"cat_transport"},
-{"id":11,"date":"২৬/১০/২০২৬","desc":"Tasher Fingerprint","amount":3000,"categoryId":"cat_bmet"},
+{"id":11,"date":"২৬/১০/২০২৬","desc":"Tasher Fingerprint","amount":3000,"categoryId":"cat_tasher"},
 {"id":12,"date":"২৬/১১/২০২৬","desc":"BMET Fingerprint","amount":2000,"categoryId":"cat_bmet"},
 {"id":13,"date":"০২/১২/২০২৬","desc":"Marketing / মার্কেটিং","amount":16500,"categoryId":"cat_shopping"},
 {"id":14,"date":"০৬/১২/২০২৬","desc":"লাগেজ/ব্যাগ বাবদ","amount":6500,"categoryId":"cat_shopping"},
 {"id":16,"date":"০৬/১২/২০২৬","desc":"শরিফুল পাসপোর্ট ভিসা বাবদ","amount":450000,"categoryId":"cat_visa"},
-{"id":15,"date":"১০/১২/২০২৬","desc":"Money Exchange and জমা","amount":16000,"categoryId":"cat_bank"}],
-"meta":{"badge":"📄 খরচের হিসাব বিবরণী / Expense Statement","title":"বিদেশ গমন ও ভিসা সংক্রান্ত খরচের হিসাব","subtitle":"নাম: শরিফুল ইসলাম | বছর: ২০২৬ | সকল মেডিকেল, পুলিশ ক্লিয়ারেন্স, BMET ও ভিসা খরচ","currency":"৳","includeVisa":true}}</script>
+{"id":15,"date":"১০/১২/২০২৬","desc":"Money Exchange and চশমা","amount":16000,"categoryId":"cat_bank"}],
+"meta":{"badge":"📄 খরচের হিসাব বিবরণী / Expense Statement","title":"বিদেশ গমন ও ভিসা সংক্রান্ত খরচের হিসাব","subtitle":"নাম: মোঃ রেদোয়ান হোসাইন ফাহিম | বছর: ২০২৬ | সকল মেডিকেল, পুলিশ ক্লিয়ারেন্স, BMET ও ভিসা খরচ","currency":"৳","includeVisa":true}}</script>
 
 <script>
 const BN='০১২৩৪৫৬৭৮৯', KEY='bengali_expense_manager_v4', OLD_KEY='bengali_expense_manager_v3';
@@ -511,8 +498,9 @@ function bind(){
 /* ---------- প্রিন্ট: সবকিছু A4-এর ১ পৃষ্ঠায় ---------- */
 function fitPrint(){
   const r=$('printRoot');r.style.zoom='';
-  const rows=getFiltered().length,est=390+rows*30,s=Math.min(1,980/est);
-  if(s<1)r.style.zoom=s.toFixed(3);
+  const W=793.7,H=1120,w=1152;let z=W/w;r.style.zoom=z;
+  const h=r.getBoundingClientRect().height;
+  if(h>H)r.style.zoom=(z*H/h).toFixed(4);
 }
 window.addEventListener('beforeprint',fitPrint);
 window.addEventListener('afterprint',()=>{$('printRoot').style.zoom=''});
