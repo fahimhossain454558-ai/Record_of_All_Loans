@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>খরচের হিসাব বিবরণী / Expense Statement</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700&family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/*! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com*/*,:after,:before{box-sizing:border-box;border:0 solid #e5e7eb}:after,:before{--tw-content:""}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:Noto Sans Bengali,Hind Siliguri,sans-serif;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0}fieldset,legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.fixed{position:fixed}.inset-0{inset:0}.bottom-5{bottom:1.25rem}.right-5{right:1.25rem}.z-50{z-index:50}.z-\[60\]{z-index:60}.z-\[70\]{z-index:70}.mx-auto{margin-left:auto;margin-right:auto}.mb-1{margin-bottom:.25rem}.mb-2{margin-bottom:.5rem}.mb-3{margin-bottom:.75rem}.mb-4{margin-bottom:1rem}.mb-5{margin-bottom:1.25rem}.mb-6{margin-bottom:1.5rem}.mt-0\.5{margin-top:.125rem}.mt-1{margin-top:.25rem}.mt-2{margin-top:.5rem}.mt-3{margin-top:.75rem}.mt-6{margin-top:1.5rem}.block{display:block}.inline-block{display:inline-block}.flex{display:flex}.inline-flex{display:inline-flex}.table{display:table}.grid{display:grid}.hidden{display:none}.h-2{height:.5rem}.h-2\.5{height:.625rem}.h-4{height:1rem}.h-6{height:1.5rem}.h-8{height:2rem}.h-9{height:2.25rem}.max-h-40{max-height:10rem}.max-h-\[90vh\]{max-height:90vh}.min-h-screen{min-height:100vh}.w-10{width:2.5rem}.w-11{width:2.75rem}.w-14{width:3.5rem}.w-2{width:.5rem}.w-2\.5{width:.625rem}.w-28{width:7rem}.w-36{width:9rem}.w-4{width:1rem}.w-48{width:12rem}.w-6{width:1.5rem}.w-9{width:2.25rem}.w-full{width:100%}.min-w-0{min-width:0}.max-w-6xl{max-width:72rem}.max-w-md{max-width:28rem}.max-w-xl{max-width:36rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.border-collapse{border-collapse:collapse}.cursor-pointer{cursor:pointer}.select-none{-webkit-user-select:none;-moz-user-select:none;user-select:none}.grid-cols-1{grid-template-columns:repeat(1,minmax(0,1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-end{align-items:flex-end}.items-center{align-items:center}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:.25rem}.gap-1\.5{gap:.375rem}.gap-2{gap:.5rem}.gap-2\.5{gap:.625rem}.gap-3{gap:.75rem}.gap-4{gap:1rem}.space-y-1\.5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.375rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.375rem*var(--tw-space-y-reverse))}.space-y-2>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.5rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.5rem*var(--tw-space-y-reverse))}.space-y-2\.5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.625rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.625rem*var(--tw-space-y-reverse))}.space-y-3>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.75rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.75rem*var(--tw-space-y-reverse))}.space-y-4>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem*var(--tw-space-y-reverse))}.divide-y>:not([hidden])~:not([hidden]){--tw-divide-y-reverse:0;border-top-width:calc(1px*(1 - var(--tw-divide-y-reverse)));border-bottom-width:calc(1px*var(--tw-divide-y-reverse))}.divide-slate-200>:not([hidden])~:not([hidden]){--tw-divide-opacity:1;border-color:rgb(226 232 240/var(--tw-divide-opacity,1))}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.overflow-y-auto{overflow-y:auto}.whitespace-nowrap{white-space:nowrap}.rounded{border-radius:.25rem}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:.5rem}.rounded-xl{border-radius:.75rem}.border{border-width:1px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-t-2{border-top-width:2px}.border-amber-200{--tw-border-opacity:1;border-color:rgb(253 230 138/var(--tw-border-opacity,1))}.border-black\/15{border-color:rgba(0,0,0,.15)}.border-blue-200{--tw-border-opacity:1;border-color:rgb(191 219 254/var(--tw-border-opacity,1))}.border-emerald-200{--tw-border-opacity:1;border-color:rgb(167 243 208/var(--tw-border-opacity,1))}.border-emerald-300{--tw-border-opacity:1;border-color:rgb(110 231 183/var(--tw-border-opacity,1))}.border-purple-100{--tw-border-opacity:1;border-color:rgb(243 232 255/var(--tw-border-opacity,1))}.border-purple-200{--tw-border-opacity:1;border-color:rgb(233 213 255/var(--tw-border-opacity,1))}.border-purple-300{--tw-border-opacity:1;border-color:rgb(216 180 254/var(--tw-border-opacity,1))}.border-rose-200{--tw-border-opacity:1;border-color:rgb(254 205 211/var(--tw-border-opacity,1))}.border-slate-200{--tw-border-opacity:1;border-color:rgb(226 232 240/var(--tw-border-opacity,1))}.border-slate-300{--tw-border-opacity:1;border-color:rgb(203 213 225/var(--tw-border-opacity,1))}.border-slate-800{--tw-border-opacity:1;border-color:rgb(30 41 59/var(--tw-border-opacity,1))}.bg-amber-50{--tw-bg-opacity:1;background-color:rgb(255 251 235/var(--tw-bg-opacity,1))}.bg-blue-50{--tw-bg-opacity:1;background-color:rgb(239 246 255/var(--tw-bg-opacity,1))}.bg-emerald-100{--tw-bg-opacity:1;background-color:rgb(209 250 229/var(--tw-bg-opacity,1))}.bg-emerald-50{--tw-bg-opacity:1;background-color:rgb(236 253 245/var(--tw-bg-opacity,1))}.bg-emerald-600{--tw-bg-opacity:1;background-color:rgb(5 150 105/var(--tw-bg-opacity,1))}.bg-purple-50{--tw-bg-opacity:1;background-color:rgb(250 245 255/var(--tw-bg-opacity,1))}.bg-purple-600{--tw-bg-opacity:1;background-color:rgb(147 51 234/var(--tw-bg-opacity,1))}.bg-rose-50{--tw-bg-opacity:1;background-color:rgb(255 241 242/var(--tw-bg-opacity,1))}.bg-rose-600{--tw-bg-opacity:1;background-color:rgb(225 29 72/var(--tw-bg-opacity,1))}.bg-slate-100{--tw-bg-opacity:1;background-color:rgb(241 245 249/var(--tw-bg-opacity,1))}.bg-slate-200{--tw-bg-opacity:1;background-color:rgb(226 232 240/var(--tw-bg-opacity,1))}.bg-slate-50{--tw-bg-opacity:1;background-color:rgb(248 250 252/var(--tw-bg-opacity,1))}.bg-slate-800{--tw-bg-opacity:1;background-color:rgb(30 41 59/var(--tw-bg-opacity,1))}.bg-slate-900{--tw-bg-opacity:1;background-color:rgb(15 23 42/var(--tw-bg-opacity,1))}.bg-slate-900\/50{background-color:rgba(15,23,42,.5)}.bg-slate-900\/60{background-color:rgba(15,23,42,.6)}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.bg-white\/15{background-color:hsla(0,0%,100%,.15)}.bg-white\/80{background-color:hsla(0,0%,100%,.8)}.bg-gradient-to-r{background-image:linear-gradient(to right,var(--tw-gradient-stops))}.from-emerald-800{--tw-gradient-from:#065f46 var(--tw-gradient-from-position);--tw-gradient-to:rgba(6,95,70,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}.from-purple-700{--tw-gradient-from:#7e22ce var(--tw-gradient-from-position);--tw-gradient-to:rgba(126,34,206,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}.via-emerald-700{--tw-gradient-to:rgba(4,120,87,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),#047857 var(--tw-gradient-via-position),var(--tw-gradient-to)}.to-indigo-700{--tw-gradient-to:#4338ca var(--tw-gradient-to-position)}.to-teal-800{--tw-gradient-to:#115e59 var(--tw-gradient-to-position)}.p-1{padding:.25rem}.p-2\.5{padding:.625rem}.p-3{padding:.75rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.px-1{padding-left:.25rem;padding-right:.25rem}.px-1\.5{padding-left:.375rem;padding-right:.375rem}.px-2{padding-left:.5rem;padding-right:.5rem}.px-2\.5{padding-left:.625rem;padding-right:.625rem}.px-3{padding-left:.75rem;padding-right:.75rem}.px-3\.5{padding-left:.875rem;padding-right:.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.py-0\.5{padding-top:.125rem;padding-bottom:.125rem}.py-1{padding-top:.25rem;padding-bottom:.25rem}.py-1\.5{padding-top:.375rem;padding-bottom:.375rem}.py-12{padding-top:3rem;padding-bottom:3rem}.py-2{padding-top:.5rem;padding-bottom:.5rem}.py-2\.5{padding-top:.625rem;padding-bottom:.625rem}.py-3{padding-top:.75rem;padding-bottom:.75rem}.py-3\.5{padding-top:.875rem;padding-bottom:.875rem}.py-4{padding-top:1rem;padding-bottom:1rem}.pb-14{padding-bottom:3.5rem}.pb-3{padding-bottom:.75rem}.pt-3{padding-top:.75rem}.pt-4{padding-top:1rem}.pt-5{padding-top:1.25rem}.text-left{text-align:left}.text-center{text-align:center}.text-right{text-align:right}.font-mono{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace}.text-2xl{font-size:1.5rem;line-height:2rem}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:.875rem;line-height:1.25rem}.text-xs{font-size:.75rem;line-height:1rem}.font-bold{font-weight:700}.font-medium{font-weight:500}.font-normal{font-weight:400}.font-semibold{font-weight:600}.leading-relaxed{line-height:1.625}.text-amber-600{--tw-text-opacity:1;color:rgb(217 119 6/var(--tw-text-opacity,1))}.text-amber-800{--tw-text-opacity:1;color:rgb(146 64 14/var(--tw-text-opacity,1))}.text-amber-900{--tw-text-opacity:1;color:rgb(120 53 15/var(--tw-text-opacity,1))}.text-blue-700{--tw-text-opacity:1;color:rgb(29 78 216/var(--tw-text-opacity,1))}.text-emerald-100{--tw-text-opacity:1;color:rgb(209 250 229/var(--tw-text-opacity,1))}.text-emerald-600{--tw-text-opacity:1;color:rgb(5 150 105/var(--tw-text-opacity,1))}.text-emerald-700{--tw-text-opacity:1;color:rgb(4 120 87/var(--tw-text-opacity,1))}.text-emerald-800{--tw-text-opacity:1;color:rgb(6 95 70/var(--tw-text-opacity,1))}.text-emerald-900{--tw-text-opacity:1;color:rgb(6 78 59/var(--tw-text-opacity,1))}.text-purple-100{--tw-text-opacity:1;color:rgb(243 232 255/var(--tw-text-opacity,1))}.text-purple-600{--tw-text-opacity:1;color:rgb(147 51 234/var(--tw-text-opacity,1))}.text-purple-700{--tw-text-opacity:1;color:rgb(126 34 206/var(--tw-text-opacity,1))}.text-purple-900{--tw-text-opacity:1;color:rgb(88 28 135/var(--tw-text-opacity,1))}.text-rose-600{--tw-text-opacity:1;color:rgb(225 29 72/var(--tw-text-opacity,1))}.text-rose-700{--tw-text-opacity:1;color:rgb(190 18 60/var(--tw-text-opacity,1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184/var(--tw-text-opacity,1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139/var(--tw-text-opacity,1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105/var(--tw-text-opacity,1))}.text-slate-700{--tw-text-opacity:1;color:rgb(51 65 85/var(--tw-text-opacity,1))}.text-slate-800{--tw-text-opacity:1;color:rgb(30 41 59/var(--tw-text-opacity,1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.underline{text-decoration-line:underline}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgba(0,0,0,.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color)}.shadow-2xl,.shadow-md{box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgba(0,0,0,.1),0 2px 4px -2px rgba(0,0,0,.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color),0 2px 4px -2px var(--tw-shadow-color)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgba(0,0,0,.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.outline-none{outline:2px solid transparent;outline-offset:2px}.ring-2{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0 0 #0000)}.ring-slate-400{--tw-ring-opacity:1;--tw-ring-color:rgb(148 163 184/var(--tw-ring-opacity,1))}.ring-offset-1{--tw-ring-offset-width:1px}.blur{--tw-blur:blur(8px)}.blur,.filter{filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,-webkit-backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter,-webkit-backdrop-filter;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.hover\:scale-105:hover{--tw-scale-x:1.05;--tw-scale-y:1.05}.hover\:scale-105:hover,.hover\:scale-110:hover{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.hover\:scale-110:hover{--tw-scale-x:1.1;--tw-scale-y:1.1}.hover\:bg-blue-100:hover{--tw-bg-opacity:1;background-color:rgb(219 234 254/var(--tw-bg-opacity,1))}.hover\:bg-emerald-50:hover{--tw-bg-opacity:1;background-color:rgb(236 253 245/var(--tw-bg-opacity,1))}.hover\:bg-emerald-700:hover{--tw-bg-opacity:1;background-color:rgb(4 120 87/var(--tw-bg-opacity,1))}.hover\:bg-purple-700:hover{--tw-bg-opacity:1;background-color:rgb(126 34 206/var(--tw-bg-opacity,1))}.hover\:bg-rose-100:hover{--tw-bg-opacity:1;background-color:rgb(255 228 230/var(--tw-bg-opacity,1))}.hover\:bg-rose-50:hover{--tw-bg-opacity:1;background-color:rgb(255 241 242/var(--tw-bg-opacity,1))}.hover\:bg-rose-700:hover{--tw-bg-opacity:1;background-color:rgb(190 18 60/var(--tw-bg-opacity,1))}.hover\:bg-slate-200:hover{--tw-bg-opacity:1;background-color:rgb(226 232 240/var(--tw-bg-opacity,1))}.hover\:bg-slate-300:hover{--tw-bg-opacity:1;background-color:rgb(203 213 225/var(--tw-bg-opacity,1))}.hover\:bg-slate-50:hover{--tw-bg-opacity:1;background-color:rgb(248 250 252/var(--tw-bg-opacity,1))}.hover\:bg-slate-900:hover{--tw-bg-opacity:1;background-color:rgb(15 23 42/var(--tw-bg-opacity,1))}.hover\:bg-white\/25:hover{background-color:hsla(0,0%,100%,.25)}.hover\:text-slate-700:hover{--tw-text-opacity:1;color:rgb(51 65 85/var(--tw-text-opacity,1))}.hover\:underline:hover{text-decoration-line:underline}.hover\:opacity-90:hover{opacity:.9}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.focus\:ring-2:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0 0 #0000)}.focus\:ring-emerald-500:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(16 185 129/var(--tw-ring-opacity,1))}.disabled\:opacity-25:disabled{opacity:.25}@media (min-width:640px){.sm\:col-span-2{grid-column:span 2/span 2}.sm\:col-span-3{grid-column:span 3/span 3}.sm\:col-span-4{grid-column:span 4/span 4}.sm\:col-span-6{grid-column:span 6/span 6}.sm\:inline{display:inline}.sm\:grid-cols-12{grid-template-columns:repeat(12,minmax(0,1fr))}.sm\:p-5{padding:1.25rem}.sm\:p-8{padding:2rem}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:pt-8{padding-top:2rem}.sm\:text-3xl{font-size:1.875rem;line-height:2.25rem}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-lg{font-size:1.125rem;line-height:1.75rem}.sm\:text-sm{font-size:.875rem;line-height:1.25rem}.sm\:text-xl{font-size:1.25rem;line-height:1.75rem}}@media (min-width:768px){.md\:w-3\/4{width:75%}.md\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.md\:flex-row{flex-direction:row}.md\:items-center{align-items:center}}@media (min-width:1024px){.lg\:flex-row{flex-direction:row}.lg\:px-8{padding-left:2rem;padding-right:2rem}}
+html,body,button,input,select,textarea{font-family:"Noto Sans Bengali","Hind Siliguri",sans-serif!important;font-variant-numeric:normal;font-feature-settings:normal}
+td,th,.cell{line-height:1.7}
+.et{border-bottom:1px dashed transparent;cursor:text;border-radius:4px}
+.et:hover{background:rgba(255,255,255,.12);border-bottom-color:rgba(255,255,255,.7)}
+.et:focus{outline:2px solid rgba(255,255,255,.8);background:rgba(255,255,255,.18);padding:2px 6px}
+.cell{display:inline-block;padding:2px 6px;border-radius:4px;cursor:text}
+.cell:hover{background:rgba(148,163,184,.25)}
+.cell:focus{background:#fff;outline:2px solid #10b981}
+input[type=color]{-webkit-appearance:none;border:none;padding:0;cursor:pointer;background:none}
+input[type=color]::-webkit-color-swatch-wrapper{padding:0}
+input[type=color]::-webkit-color-swatch{border:1px solid rgba(0,0,0,.15);border-radius:8px}
+@page{size:A4 portrait;margin:8mm}
+@media print{
+html,body{background:#fff!important;width:auto!important;height:auto!important;margin:0!important;padding:0!important;min-height:0!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.no-print{display:none!important}
+*{box-shadow:none!important}
+#printRoot{max-width:none!important;width:100%!important;margin:0!important;padding:0!important;page-break-after:avoid;break-after:avoid;page-break-inside:avoid;break-inside:avoid}
+.et{border:none!important;background:none!important;padding:0!important}
+header{background:#065f46!important;color:#fff!important;padding:8px 12px!important;margin-bottom:6px!important;border-radius:8px!important;flex-direction:row!important;align-items:center!important}
+header .w-full{width:100%!important}
+header h1{font-size:16px!important;line-height:1.3!important}
+header p,header .inline-block{font-size:10px!important;line-height:1.3!important}
+section.grid{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:6px!important;margin-bottom:6px!important}
+section.grid>div{padding:6px 10px!important;border-radius:8px!important}
+section.grid h2{font-size:15px!important;margin-top:0!important;line-height:1.3!important}
+section.grid p{font-size:9px!important;margin-top:1px!important;line-height:1.3!important}
+section.bg-white{padding:6px 8px!important;margin-bottom:6px!important;border-radius:8px!important}
+section.bg-white h3{font-size:10px!important}
+#catSummary{gap:4px!important}
+.cat-badge{font-size:9px!important;padding:2px 7px!important;gap:4px!important;white-space:nowrap!important;line-height:1.3!important}
+#catSummary .cat-badge{border-radius:8px!important}
+.overflow-x-auto{overflow:visible!important}
+section.overflow-hidden{border-radius:8px!important;overflow:visible!important}
+section.overflow-hidden>div:first-child{padding:5px 10px!important}
+section.overflow-hidden h3{font-size:12px!important}
+#shownBadge{font-size:9px!important;padding:1px 8px!important}
+table{width:100%!important;font-size:10px!important}
+thead tr{font-size:9px!important}
+th,td{border:1px solid #cbd5e1!important;padding:3px 6px!important;line-height:1.3!important}
+tbody{font-size:10px!important}
+tbody tr{page-break-inside:avoid;break-inside:avoid}
+.cell{padding:0!important;display:inline!important;background:none!important;outline:none!important}
+tfoot td{font-size:12px!important;padding:5px 8px!important}
+footer{margin-top:6px!important;padding:5px 8px!important;border-radius:8px!important}
+footer p{font-size:9px!important;line-height:1.3!important}
+}
+</style>
+</head>
+<body class="bg-slate-100 text-slate-800 antialiased min-h-screen pb-14">
+<div id="printRoot" class="max-w-6xl mx-auto px-3 sm:px-6 lg:px-8 pt-5 sm:pt-8">
+
+<!-- টপ বার -->
+<div class="no-print flex flex-wrap items-center justify-between gap-3 mb-4 bg-white px-4 py-2.5 rounded-2xl border border-slate-200 shadow-sm">
+  <span id="saveInd" class="inline-flex items-center gap-1.5 text-xs font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200 px-2.5 py-1 rounded-full">● অটো-সেভ চালু</span>
+  <div class="flex flex-wrap items-center gap-2 text-xs font-semibold">
+    <button onclick="openCatModal()" class="bg-purple-600 hover:bg-purple-700 text-white px-3.5 py-1.5 rounded-xl">🏷️ ক্যাটাগরি ও কালার</button>
+    <span class="inline-flex items-center gap-1 bg-slate-100 px-2.5 py-1 rounded-xl border border-slate-200">মুদ্রা:
+      <input id="currencyInput" maxlength="5" class="w-9 text-center font-bold bg-white border border-slate-300 rounded px-1 py-0.5"></span>
+    <button onclick="exportCSV()" class="bg-slate-100 hover:bg-slate-200 text-slate-700 px-3 py-1.5 rounded-xl">⬇ CSV</button>
+    <button onclick="downloadHTML()" class="bg-blue-50 hover:bg-blue-100 text-blue-700 border border-blue-200 px-3 py-1.5 rounded-xl">💾 HTML সেভ</button>
+    <button onclick="askConfirm('সব পরিবর্তন মুছে ডিফল্ট ১৬টি খরচ ও ক্যাটাগরিতে ফিরে যাবেন?',resetAll)" class="bg-rose-50 hover:bg-rose-100 text-rose-700 border border-rose-200 px-3 py-1.5 rounded-xl">↺ রিসেট</button>
+  </div>
+</div>
+
+<!-- হেডার -->
+<header class="bg-gradient-to-r from-emerald-800 via-emerald-700 to-teal-800 text-white rounded-2xl p-6 sm:p-8 shadow-md mb-6 flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
+  <div class="w-full md:w-3/4 space-y-1.5">
+    <div class="inline-block bg-white/15 px-3 py-1 rounded-full text-xs font-medium"><span id="docBadge" contenteditable="true" class="et outline-none"></span></div>
+    <h1 id="docTitle" contenteditable="true" class="et text-2xl sm:text-3xl font-bold block"></h1>
+    <p id="docSubtitle" contenteditable="true" class="et text-emerald-100 text-sm sm:text-base block"></p>
+  </div>
+  <button onclick="window.print()" class="no-print shrink-0 bg-white text-emerald-900 hover:bg-emerald-50 font-bold px-4 py-2.5 rounded-xl shadow-sm">🖨️ প্রিন্ট / PDF সেভ</button>
+</header>
+
+<!-- কার্ড -->
+<section class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-5">
+  <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-sm"><p class="text-sm font-semibold text-slate-500">সর্বমোট খরচ (সব খাত)</p><h2 id="cTotal" class="text-2xl sm:text-3xl font-bold mt-1"></h2><p id="cTotalN" class="text-xs text-slate-500 mt-2"></p></div>
+  <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-sm"><p class="text-sm font-semibold text-slate-500">অন্যান্য খরচ (ভিসা বাদে)</p><h2 id="cOther" class="text-2xl sm:text-3xl font-bold text-blue-700 mt-1"></h2><p id="cOtherN" class="text-xs text-slate-500 mt-2"></p></div>
+  <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-sm"><p class="text-sm font-semibold text-slate-500">পাসপোর্ট ও ভিসা খাত</p><h2 id="cVisa" class="text-2xl sm:text-3xl font-bold text-amber-600 mt-1"></h2><p id="cVisaN" class="text-xs text-slate-500 mt-2"></p></div>
+</section>
+
+<!-- ক্যাটাগরি সারসংক্ষেপ -->
+<section class="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200 shadow-sm mb-6">
+  <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+    <h3 class="text-sm font-bold text-slate-700">ক্যাটাগরি অনুযায়ী মোট হিসাব <span class="no-print text-xs text-slate-400 font-normal">(ফিল্টার করতে ক্লিক করুন)</span></h3>
+    <button onclick="openCatModal()" class="no-print text-xs font-semibold text-purple-600 hover:underline">+ নতুন ক্যাটাগরি ও কালার</button>
+  </div>
+  <div id="catSummary" class="flex flex-wrap gap-2.5"></div>
+</section>
+
+<!-- সার্চ ও নতুন খরচ -->
+<section class="no-print bg-white rounded-2xl p-4 sm:p-5 border border-slate-200 shadow-sm mb-6 space-y-4">
+  <div class="flex flex-col lg:flex-row gap-3">
+    <input id="searchInput" placeholder="🔍 তারিখ, বিবরণ, ক্যাটাগরি বা টাকা লিখে খুঁজুন..." class="flex-1 px-4 py-2.5 bg-slate-50 border border-slate-300 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500">
+    <div class="flex flex-wrap items-center gap-2">
+      <select id="filterSel" class="bg-slate-50 border border-slate-300 text-sm font-semibold rounded-xl px-3 py-2.5"></select>
+      <label class="inline-flex items-center gap-2 bg-amber-50 border border-amber-200 px-3 py-2.5 rounded-xl cursor-pointer select-none text-sm font-semibold text-amber-900"><input type="checkbox" id="visaToggle" class="w-4 h-4"> ভিসা খাত সহ</label>
+      <button id="addBtn" class="bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold px-4 py-2.5 rounded-xl">+ নতুন খরচ যোগ</button>
+    </div>
+  </div>
+  <form id="addForm" class="hidden pt-4 border-t border-slate-200 space-y-3 bg-slate-50 p-4 rounded-xl">
+    <div class="grid grid-cols-1 sm:grid-cols-12 gap-3">
+      <label class="sm:col-span-2 text-xs font-bold">তারিখ<input id="newDate" placeholder="১৫/১২/২০২৬" required class="mt-1 w-full px-3 py-2 bg-white border border-slate-300 rounded-xl text-sm font-normal"></label>
+      <label class="sm:col-span-4 text-xs font-bold">খরচের বিবরণ<input id="newDesc" placeholder="যেমন: বিমান টিকেট" required class="mt-1 w-full px-3 py-2 bg-white border border-slate-300 rounded-xl text-sm font-normal"></label>
+      <label class="sm:col-span-3 text-xs font-bold">ক্যাটাগরি<select id="newCat" class="mt-1 w-full px-3 py-2 bg-white border border-slate-300 rounded-xl text-sm font-normal"></select></label>
+      <label class="sm:col-span-3 text-xs font-bold">টাকা (বাংলা/ইংরেজি)<input id="newAmount" placeholder="৫০০০ বা 5000" required class="mt-1 w-full px-3 py-2 bg-white border border-slate-300 rounded-xl text-sm font-bold"></label>
+    </div>
+    <div id="customBox" class="hidden grid grid-cols-1 sm:grid-cols-12 gap-3 items-center bg-purple-50 border border-purple-200 p-3 rounded-xl">
+      <label class="sm:col-span-6 text-xs font-bold text-purple-900">নতুন ক্যাটাগরির নাম<input id="newCatName" placeholder="যেমন: বিমান টিকেট, হোটেল" class="mt-1 w-full px-3 py-1.5 bg-white border border-purple-300 rounded-lg text-sm font-normal"></label>
+      <div class="sm:col-span-6"><p class="text-xs font-bold text-purple-900 mb-1">কালার</p><div class="flex items-center gap-2"><input type="color" id="newCatColor" value="#0284c7" class="w-10 h-8"><div id="sw1" class="flex flex-wrap gap-1.5"></div></div></div>
+    </div>
+    <div class="flex justify-end gap-2">
+      <button type="button" onclick="$('addForm').classList.add('hidden')" class="px-4 py-2 bg-slate-200 hover:bg-slate-300 text-sm font-semibold rounded-xl">বাতিল</button>
+      <button class="bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-bold py-2 px-5 rounded-xl">তালিকায় যোগ করুন</button>
+    </div>
+  </form>
+</section>
+
+<!-- টেবিল -->
+<section class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+  <div class="px-5 py-3.5 border-b border-slate-200 flex flex-wrap justify-between items-center gap-2 bg-slate-50">
+    <h3 class="font-bold text-base sm:text-lg">খরচের বিস্তারিত তালিকা <span class="no-print text-xs text-slate-500 font-normal hidden sm:inline">(ঘরে ক্লিক করে এডিট, Enter চাপলে সেভ)</span></h3>
+    <span id="shownBadge" class="text-xs font-semibold bg-emerald-100 text-emerald-800 px-3 py-1 rounded-full"></span>
+  </div>
+  <div class="overflow-x-auto">
+    <table class="w-full text-left border-collapse">
+      <thead><tr class="bg-slate-100 text-slate-600 text-xs sm:text-sm border-b border-slate-200">
+        <th class="py-3 px-3 w-14 text-center">নং</th><th class="py-3 px-3 w-36">তারিখ</th><th class="py-3 px-4">খরচের বিবরণ</th>
+        <th class="py-3 px-3 text-center w-48">ক্যাটাগরি</th><th class="py-3 px-4 text-right w-36">পরিমাণ</th><th class="no-print py-3 px-3 text-center w-28">অ্যাকশন</th>
+      </tr></thead>
+      <tbody id="tbody" class="divide-y divide-slate-200 text-sm sm:text-base"></tbody>
+      <tfoot><tr class="bg-emerald-50 font-bold border-t-2 border-emerald-300">
+        <td colspan="4" id="footLabel" class="py-4 px-4 text-right text-base sm:text-lg"></td>
+        <td id="footTotal" class="py-4 px-4 text-right text-lg sm:text-xl text-emerald-800 whitespace-nowrap"></td><td class="no-print"></td>
+      </tr></tfoot>
+    </table>
+  </div>
+  <div id="emptyState" class="hidden py-12 text-center"><p class="text-slate-500">কোনো খরচের তথ্য পাওয়া যায়নি।</p>
+    <button onclick="resetFilters()" class="mt-3 text-sm font-semibold text-emerald-600 underline">ফিল্টার রিসেট করুন</button></div>
+</section>
+
+<footer class="mt-6 bg-white/80 rounded-2xl p-4 border border-slate-200 text-center"><p id="footNote" class="text-xs sm:text-sm text-slate-600"></p></footer>
+</div>
+
+<!-- ক্যাটাগরি ম্যানেজার -->
+<div id="catModal" class="no-print hidden fixed inset-0 bg-slate-900/60 backdrop-blur-sm z-50 flex items-center justify-center p-3">
+  <div class="bg-white rounded-2xl max-w-xl w-full shadow-2xl overflow-hidden flex flex-col max-h-[90vh]">
+    <div class="px-5 py-4 bg-gradient-to-r from-purple-700 to-indigo-700 text-white flex justify-between items-center">
+      <div><h3 class="text-lg font-bold">ক্যাটাগরি ও কালার ম্যানেজার</h3><p class="text-xs text-purple-100">নিজে লিখে নতুন ক্যাটাগরি তৈরি করুন, নাম ও রঙ বদলান</p></div>
+      <button onclick="closeCatModal()" class="px-2.5 py-1 rounded-lg bg-white/15 hover:bg-white/25">✕</button>
+    </div>
+    <form id="catForm" class="p-4 bg-purple-50 border-b border-purple-100 space-y-3">
+      <div class="grid grid-cols-1 sm:grid-cols-12 gap-3 items-end">
+        <label class="sm:col-span-6 text-xs font-bold">ক্যাটাগরির নাম<input id="mName" required placeholder="যেমন: বিমান টিকেট" class="mt-1 w-full px-3 py-2 bg-white border border-slate-300 rounded-xl text-sm font-normal"></label>
+        <div class="sm:col-span-3"><p class="text-xs font-bold mb-1">কালার</p><div class="flex items-center gap-2"><input type="color" id="mColor" value="#7c3aed" class="w-11 h-9"><span id="mHex" class="text-xs font-mono text-slate-500">#7C3AED</span></div></div>
+        <button class="sm:col-span-3 bg-purple-600 hover:bg-purple-700 text-white text-sm font-bold py-2 rounded-xl">+ তৈরি করুন</button>
+      </div>
+      <div class="flex flex-wrap items-center gap-2"><span class="text-xs font-semibold text-slate-500">দ্রুত কালার:</span><div id="sw2" class="flex flex-wrap gap-1.5"></div></div>
+    </form>
+    <div class="p-4 overflow-y-auto flex-1">
+      <h4 class="text-xs font-bold text-slate-500 mb-2">বিদ্যমান ক্যাটাগরি <span class="font-normal">(☑ = ভিসা/পাসপোর্ট খাত হিসেবে গণ্য হবে)</span></h4>
+      <div id="catList" class="space-y-2"></div>
+    </div>
+    <div class="px-5 py-3 bg-slate-50 border-t flex justify-end"><button onclick="closeCatModal()" class="px-5 py-2 bg-slate-800 hover:bg-slate-900 text-white text-sm font-bold rounded-xl">সম্পন্ন</button></div>
+  </div>
+</div>
+
+<!-- সারির ক্যাটাগরি পিকার -->
+<div id="pickModal" class="no-print hidden fixed inset-0 bg-slate-900/50 backdrop-blur-sm z-50 flex items-center justify-center p-3">
+  <div class="bg-white rounded-2xl max-w-md w-full p-5 shadow-2xl space-y-4">
+    <div class="flex justify-between items-start border-b pb-3"><div><h3 class="font-bold">ক্যাটাগরি নির্বাচন বা নতুন তৈরি</h3><p id="pickTitle" class="text-xs text-slate-500 mt-0.5"></p></div><button onclick="closePick()" class="text-slate-400 hover:text-slate-700">✕</button></div>
+    <div id="pickList" class="flex flex-wrap gap-2 max-h-40 overflow-y-auto p-1"></div>
+    <form id="pickForm" class="pt-3 border-t space-y-2.5">
+      <p class="text-xs font-bold text-purple-700">অথবা নতুন ক্যাটাগরি ও কালার সেট করুন:</p>
+      <div class="flex items-center gap-2">
+        <input id="pName" required placeholder="ক্যাটাগরির নাম..." class="flex-1 px-3 py-2 bg-slate-50 border border-slate-300 rounded-xl text-sm">
+        <input type="color" id="pColor" value="#059669" class="w-10 h-9 shrink-0">
+        <button class="bg-purple-600 hover:bg-purple-700 text-white text-xs font-bold px-3.5 py-2.5 rounded-xl shrink-0">সেট করুন</button>
+      </div>
+      <div id="sw3" class="flex flex-wrap gap-1.5"></div>
+    </form>
+  </div>
+</div>
+
+<!-- কনফার্ম মডাল -->
+<div id="confirmModal" class="no-print hidden fixed inset-0 bg-slate-900/50 backdrop-blur-sm z-[60] flex items-center justify-center p-4">
+  <div class="bg-white rounded-2xl max-w-md w-full p-6 shadow-2xl">
+    <h3 class="text-lg font-bold text-rose-600 mb-2">⚠️ নিশ্চিত করুন</h3>
+    <p id="confirmMsg" class="text-sm text-slate-600 mb-6 leading-relaxed"></p>
+    <div class="flex justify-end gap-3">
+      <button onclick="closeConfirm()" class="px-4 py-2 rounded-xl text-sm font-semibold bg-slate-100 hover:bg-slate-200">বাতিল</button>
+      <button id="confirmOk" class="px-4 py-2 rounded-xl text-sm font-semibold text-white bg-rose-600 hover:bg-rose-700">হ্যাঁ, করুন</button>
+    </div>
+  </div>
+</div>
+<div id="toast" class="no-print hidden fixed bottom-5 right-5 bg-slate-900 text-white text-sm font-medium px-4 py-3 rounded-xl shadow-md z-[70]"></div>
+
+<!-- ডিফল্ট ডাটা (HTML সেভ করলে এই অংশ আপডেট হয়) -->
+<script id="seedData" type="application/json">{"stamp":2,"categories":[
+{"id":"cat_medical","name":"মেডিকেল ও টেস্ট","color":"#059669"},
+{"id":"cat_police","name":"পুলিশ ক্লিয়ারেন্স","color":"#0284c7"},
+{"id":"cat_transport","name":"যাতায়াত ও ভাড়া","color":"#0d9488"},
+{"id":"cat_bmet","name":"BMET ও ফিংগারপ্রিন্ট","color":"#7c3aed"},
+{"id":"cat_bank","name":"ব্যাংক ও মানি এক্সচেঞ্জ","color":"#2563eb"},
+{"id":"cat_shopping","name":"মার্কেটিং ও লাগেজ","color":"#db2777"},
+{"id":"cat_visa","name":"পাসপোর্ট ও ভিসা","color":"#d97706","visa":true}],
+"expenses":[
+{"id":1,"date":"৩০/০৮/২০২৬","desc":"মেডিকেল খরচ","amount":15000,"categoryId":"cat_medical"},
+{"id":2,"date":"০২/০৯/২০২৬","desc":"পুলিশ ক্লিয়ারেন্স","amount":2000,"categoryId":"cat_police"},
+{"id":3,"date":"০৬/০৯/২০২৬","desc":"ট্রেন টিকেট","amount":1000,"categoryId":"cat_transport"},
+{"id":4,"date":"০৭/০৯/২০২৬","desc":"তাকামুল","amount":21000,"categoryId":"cat_medical"},
+{"id":5,"date":"১০/০৯/২০২৬","desc":"পুলিশ ক্লিয়ারেন্স ফি","amount":1000,"categoryId":"cat_police"},
+{"id":6,"date":"২১/০৯/২০২৬","desc":"Janata Bank Account","amount":1000,"categoryId":"cat_bank"},
+{"id":7,"date":"২২/০৯/২০২৬","desc":"BMET Fee","amount":1000,"categoryId":"cat_bmet"},
+{"id":8,"date":"৩০/০৯/২০২৬","desc":"BMET Prenent Fee","amount":1500,"categoryId":"cat_bmet"},
+{"id":9,"date":"৩০/০৯/২০২৬","desc":"BMET ২৪/২৫/৩০ ভাড়া বাবদ খরচ","amount":2500,"categoryId":"cat_transport"},
+{"id":10,"date":"১১/১০/২০২৬","desc":"পুলিশ ক্লিয়ারেন্স জমায় ভাড়া","amount":500,"categoryId":"cat_transport"},
+{"id":11,"date":"২৬/১০/২০২৬","desc":"Tasher Fingerprint","amount":3000,"categoryId":"cat_bmet"},
+{"id":12,"date":"২৬/১১/২০২৬","desc":"BMET Fingerprint","amount":2000,"categoryId":"cat_bmet"},
+{"id":13,"date":"০২/১২/২০২৬","desc":"Marketing / মার্কেটিং","amount":16500,"categoryId":"cat_shopping"},
+{"id":14,"date":"০৬/১২/২০২৬","desc":"লাগেজ/ব্যাগ বাবদ","amount":6500,"categoryId":"cat_shopping"},
+{"id":16,"date":"০৬/১২/২০২৬","desc":"শরিফুল পাসপোর্ট ভিসা বাবদ","amount":450000,"categoryId":"cat_visa"},
+{"id":15,"date":"১০/১২/২০২৬","desc":"Money Exchange and জমা","amount":16000,"categoryId":"cat_bank"}],
+"meta":{"badge":"📄 খরচের হিসাব বিবরণী / Expense Statement","title":"বিদেশ গমন ও ভিসা সংক্রান্ত খরচের হিসাব","subtitle":"নাম: শরিফুল ইসলাম | বছর: ২০২৬ | সকল মেডিকেল, পুলিশ ক্লিয়ারেন্স, BMET ও ভিসা খরচ","currency":"৳","includeVisa":true}}</script>
+
+<script>
+const BN='০১২৩৪৫৬৭৮৯', KEY='bengali_expense_manager_v4', OLD_KEY='bengali_expense_manager_v3';
+const PALETTE=['#059669','#0284c7','#2563eb','#7c3aed','#db2777','#e11d48','#d97706','#ea580c','#0d9488','#4f46e5','#475569','#16a34a'];
+const GENERAL={id:'cat_general',name:'সাধারণ খরচ',color:'#475569'};
+const $=id=>document.getElementById(id);
+const toBn=s=>String(s).replace(/\d/g,d=>BN[d]);
+const toEn=s=>String(s).replace(/[০-৯]/g,d=>BN.indexOf(d));
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeColor=c=>/^#[0-9a-f]{6}$/i.test(c)?c:'#475569';
+let seed=JSON.parse($('seedData').textContent);
+let state={categories:[],expenses:[],meta:{},filter:'ALL',pickId:null};
+
+const fmt=n=>(n<0?'-':'')+state.meta.currency+toBn(Math.abs(n).toLocaleString('en-IN'));
+function parseAmount(s){
+  if(typeof s==='number')return s;
+  const c=toEn(s).replace(/[,\s৳$]/g,'');
+  return /^-?\d+(\.\d+)?$/.test(c)?Math.round(parseFloat(c)):null;
+}
+function badgeStyle(hex){
+  const h=safeColor(hex).slice(1),r=parseInt(h.slice(0,2),16),g=parseInt(h.slice(2,4),16),b=parseInt(h.slice(4,6),16);
+  return `background:rgba(${r},${g},${b},.13);color:rgb(${r},${g},${b});border:1px solid rgba(${r},${g},${b},.35)`;
+}
+const getCat=id=>state.categories.find(c=>c.id===id)||GENERAL;
+const isVisa=id=>!!getCat(id).visa;
+const sameName=(a,b)=>a.trim().toLowerCase()===b.trim().toLowerCase();
+
+/* ---------- সেভ / লোড ---------- */
+function readLS(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}}
+function load(){
+  let saved=readLS(KEY);
+  if(saved&&saved.stamp!==seed.stamp)saved=null;          // নতুন HTML ফাইলের ডাটা অগ্রাধিকার পায়
+  if(!saved&&!readLS(KEY)){                                  // পুরনো সংস্করণ (v3) থেকে ডাটা আনা
+    const old=readLS(OLD_KEY);
+    if(old&&Array.isArray(old.categories)&&Array.isArray(old.expenses)){
+      old.categories.forEach(c=>{if(c.visa===undefined)c.visa=c.id==='cat_visa'});
+      saved=old;
+    }
+  }
+  const src=saved&&Array.isArray(saved.categories)&&Array.isArray(saved.expenses)?saved:seed;
+  state.categories=JSON.parse(JSON.stringify(src.categories));
+  state.expenses=JSON.parse(JSON.stringify(src.expenses));
+  state.meta={...seed.meta,...(src.meta||{})};
+}
+function save(){
+  try{localStorage.setItem(KEY,JSON.stringify({stamp:seed.stamp,categories:state.categories,expenses:state.expenses,meta:state.meta}))}
+  catch(e){toast('⚠️ ব্রাউজারে সেভ করা যায়নি, CSV/HTML সেভ করে রাখুন')}
+  const i=$('saveInd');i.textContent='✓ সংরক্ষিত হয়েছে';setTimeout(()=>i.textContent='● অটো-সেভ চালু',1200);
+}
+function toast(m){const t=$('toast');t.textContent=m;t.classList.remove('hidden');clearTimeout(window._tt);window._tt=setTimeout(()=>t.classList.add('hidden'),2800)}
+
+/* ---------- কনফার্ম ---------- */
+function askConfirm(msg,fn){$('confirmMsg').textContent=msg;$('confirmOk').onclick=()=>{closeConfirm();fn()};$('confirmModal').classList.remove('hidden')}
+function closeConfirm(){$('confirmModal').classList.add('hidden')}
+
+/* ---------- ফিল্টার ---------- */
+function getFiltered(){
+  const q=toEn($('searchInput').value.trim()).toLowerCase();
+  return state.expenses.filter(e=>{
+    if(state.filter!=='ALL'){if(e.categoryId!==state.filter)return false}
+    else if(!state.meta.includeVisa&&isVisa(e.categoryId))return false;
+    if(!q)return true;
+    return toEn(`${e.date} ${e.desc} ${getCat(e.categoryId).name} ${e.amount}`).toLowerCase().includes(q);
+  });
+}
+function resetFilters(){$('searchInput').value='';state.filter='ALL';state.meta.includeVisa=true;$('visaToggle').checked=true;save();renderAll()}
+
+/* ---------- রেন্ডার ---------- */
+function renderAll(){
+  const m=state.meta,ex=state.expenses;
+  $('docBadge').textContent=m.badge;$('docTitle').textContent=m.title;$('docSubtitle').textContent=m.subtitle;
+  if(document.activeElement!==$('currencyInput'))$('currencyInput').value=m.currency;
+  $('visaToggle').checked=m.includeVisa;
+  if(state.filter!=='ALL'&&!state.categories.some(c=>c.id===state.filter))state.filter='ALL';
+
+  // ফিল্টার ড্রপডাউন ও নতুন খরচ ফর্মের ড্রপডাউন
+  const fs=$('filterSel');
+  fs.innerHTML=`<option value="ALL">সকল ক্যাটাগরি (${toBn(ex.length)})</option>`+state.categories.map(c=>`<option value="${c.id}">${esc(c.name)} (${toBn(ex.filter(e=>e.categoryId===c.id).length)})</option>`).join('');
+  fs.value=state.filter;
+  const ns=$('newCat'),prev=ns.value;
+  ns.innerHTML=state.categories.map(c=>`<option value="${c.id}">${esc(c.name)}</option>`).join('')+'<option value="__NEW__">+ নতুন ক্যাটাগরি লিখুন...</option>';
+  if(prev&&[...ns.options].some(o=>o.value===prev))ns.value=prev;
+  $('customBox').classList.toggle('hidden',ns.value!=='__NEW__');
+
+  // ক্যাটাগরি পিল
+  const sum=$('catSummary');
+  const all=state.filter==='ALL';
+  sum.innerHTML=`<button type="button" data-f="ALL" class="px-3 py-1.5 rounded-xl text-xs font-bold border ${all?'bg-slate-800 text-white border-slate-800':'bg-slate-100 text-slate-700 border-slate-200 hover:bg-slate-200'}">সব খাত ${fmt(ex.reduce((s,e)=>s+e.amount,0))}</button>`+
+    state.categories.map(c=>{
+      const t=ex.filter(e=>e.categoryId===c.id).reduce((s,e)=>s+e.amount,0),sel=state.filter===c.id,col=safeColor(c.color);
+      return `<button type="button" data-f="${sel?'ALL':c.id}" class="cat-badge inline-flex items-center gap-2 px-3 py-1.5 rounded-xl text-xs font-bold hover:opacity-90 ${sel?'ring-2 ring-offset-1 ring-slate-400':''}" style="${sel?`background:${col};color:#fff;border:1px solid ${col}`:badgeStyle(col)}"><span class="w-2.5 h-2.5 rounded-full" style="background:${sel?'#fff':col}"></span>${esc(c.name)} <b>${fmt(t)}</b></button>`;
+    }).join('');
+
+  // কার্ড
+  const total=ex.reduce((s,e)=>s+e.amount,0),vis=ex.filter(e=>isVisa(e.categoryId)),oth=ex.filter(e=>!isVisa(e.categoryId));
+  const vT=vis.reduce((s,e)=>s+e.amount,0),oT=oth.reduce((s,e)=>s+e.amount,0);
+  $('cTotal').textContent=fmt(total);$('cTotalN').textContent=`মোট ${toBn(ex.length)}টি এন্ট্রি`;
+  $('cOther').textContent=fmt(oT);$('cOtherN').textContent=`ভিসা বাদে ${toBn(oth.length)}টি এন্ট্রি`;
+  $('cVisa').textContent=fmt(vT);$('cVisaN').textContent=`ভিসা/পাসপোর্ট খাত (${toBn(vis.length)}টি এন্ট্রি)`;
+  $('footNote').textContent=`বিঃদ্রঃ ভিসা/পাসপোর্ট খাতের ${toBn(vis.length)}টি এন্ট্রি (${fmt(vT)}) বাদে বাকি ${toBn(oth.length)}টি খরচের যোগফল ${fmt(oT)}।`;
+
+  // টেবিল
+  const list=getFiltered(),tb=$('tbody');
+  tb.innerHTML=list.map((e,i)=>{
+    const c=getCat(e.categoryId),col=safeColor(c.color);
+    return `<tr class="hover:bg-slate-50" data-id="${e.id}">
+<td class="py-3 px-3 text-center font-semibold text-slate-500">${toBn(i+1)}</td>
+<td class="py-3 px-2 whitespace-nowrap text-slate-700 font-medium"><span class="cell" data-f="date" contenteditable="true">${esc(e.date)}</span></td>
+<td class="py-3 px-3 font-medium"><span class="cell" data-f="desc" contenteditable="true">${esc(e.desc)}</span></td>
+<td class="py-3 px-3 text-center"><button data-act="pick" style="${badgeStyle(col)}" title="ক্যাটাগরি পরিবর্তন / নতুন তৈরি" class="cat-badge inline-flex items-center gap-1.5 text-xs font-bold px-3 py-1 rounded-full hover:scale-105 transition"><span class="w-2 h-2 rounded-full" style="background:${col}"></span>${esc(c.name)}</button></td>
+<td class="py-3 px-3 text-right font-bold whitespace-nowrap"><span class="cell" data-f="amount" contenteditable="true">${fmt(e.amount)}</span></td>
+<td class="no-print py-2 px-2 text-center whitespace-nowrap">
+<button data-act="up" ${i===0?'disabled':''} class="px-1.5 py-1 text-slate-500 hover:bg-slate-200 rounded disabled:opacity-25" title="উপরে">▲</button>
+<button data-act="down" ${i===list.length-1?'disabled':''} class="px-1.5 py-1 text-slate-500 hover:bg-slate-200 rounded disabled:opacity-25" title="নিচে">▼</button>
+<button data-act="del" class="px-1.5 py-1 hover:bg-rose-50 rounded" title="মুছুন">🗑️</button></td></tr>`;
+  }).join('');
+  $('emptyState').classList.toggle('hidden',list.length>0);
+  $('shownBadge').textContent=`দেখানো হচ্ছে: ${toBn(list.length)}টি আইটেম`;
+  $('footTotal').textContent=fmt(list.reduce((s,e)=>s+e.amount,0));
+  $('footLabel').textContent=state.filter!=='ALL'?`${getCat(state.filter).name} বাবদ মোট হিসাব:`:$('searchInput').value.trim()?'ফিল্টারকৃত মোট হিসাব:':!m.includeVisa?'মোট হিসাব (ভিসা খাত বাদে):':'সর্বমোট হিসাব:';
+}
+
+/* ---------- টেবিলের ইভেন্ট (ডেলিগেশন) ---------- */
+const tbody=$('tbody');
+tbody.addEventListener('focusin',e=>{
+  const el=e.target;if(el.dataset&&el.dataset.f==='amount'){const it=state.expenses.find(x=>x.id==el.closest('tr').dataset.id);if(it)el.textContent=toBn(it.amount)}
+});
+tbody.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.dataset&&e.target.dataset.f){e.preventDefault();e.target.blur()}});
+tbody.addEventListener('focusout',e=>{
+  const el=e.target,f=el.dataset&&el.dataset.f;if(!f)return;
+  const it=state.expenses.find(x=>x.id==el.closest('tr').dataset.id);if(!it)return;
+  const v=el.textContent.trim();let changed=false;
+  if(f==='amount'){
+    const n=parseAmount(v);
+    if(n===null){toast('⚠️ সঠিক টাকার পরিমাণ লিখুন (যেমন ৫০০০)')}
+    else if(n!==it.amount){it.amount=n;changed=true}
+  }else if(f==='date'){const d=toBn(toEn(v));if(d&&d!==it.date){it.date=d;changed=true}}
+  else if(v&&v!==it.desc){it.desc=v;changed=true}
+  if(changed){save();renderAll()}else el.textContent=f==='amount'?fmt(it.amount):f==='date'?it.date:it.desc;
+});
+tbody.addEventListener('click',e=>{
+  const b=e.target.closest('button[data-act]');if(!b)return;
+  const id=+b.closest('tr').dataset.id,act=b.dataset.act;
+  if(act==='pick')openPick(id);
+  else if(act==='del'){const it=state.expenses.find(x=>x.id===id);askConfirm(`"${it.desc}" (${fmt(it.amount)}) মুছে ফেলবেন?`,()=>{state.expenses=state.expenses.filter(x=>x.id!==id);save();renderAll();toast('সারিটি মুছে ফেলা হয়েছে')})}
+  else moveRow(id,act==='up'?-1:1);
+});
+function moveRow(id,dir){          // বর্তমানে দেখানো তালিকার ভেতরে প্রতিবেশীর সাথে অবস্থান বদল
+  const list=getFiltered(),i=list.findIndex(x=>x.id===id),nb=list[i+dir];if(!nb)return;
+  const a=state.expenses.findIndex(x=>x.id===id),b=state.expenses.findIndex(x=>x.id===nb.id);
+  [state.expenses[a],state.expenses[b]]=[state.expenses[b],state.expenses[a]];save();renderAll();
+}
+
+/* ---------- ক্যাটাগরি ---------- */
+function addCategory(name,color){            // বিদ্যমান নাম হলে কালার বদলায় না
+  const n=name.trim(),ex=state.categories.find(c=>sameName(c.name,n));
+  if(ex)return{cat:ex,existed:true};
+  const cat={id:'cat_'+Date.now()+'_'+Math.floor(Math.random()*1000),name:n,color:safeColor(color)};
+  state.categories.push(cat);return{cat,existed:false};
+}
+function swatches(boxId,inputId,hexId){
+  const box=$(boxId);box.innerHTML='';
+  PALETTE.forEach(c=>{const b=document.createElement('button');b.type='button';b.style.background=c;b.title=c;b.className='w-6 h-6 rounded-full border border-black/15 hover:scale-110 transition';
+    b.onclick=()=>{$(inputId).value=c;if(hexId)$(hexId).textContent=c.toUpperCase()};box.appendChild(b)});
+}
+function openCatModal(){renderCatList();$('catModal').classList.remove('hidden')}
+function closeCatModal(){$('catModal').classList.add('hidden');renderAll()}
+function renderCatList(){
+  $('catList').innerHTML=state.categories.map(c=>`<div class="flex items-center justify-between gap-2 p-2.5 bg-slate-50 border border-slate-200 rounded-xl">
+<div class="flex items-center gap-2 flex-1 min-w-0"><input type="color" value="${safeColor(c.color)}" onchange="setCatColor('${c.id}',this.value)" class="w-9 h-9 shrink-0">
+<input value="${esc(c.name)}" onblur="setCatName('${c.id}',this)" onkeydown="if(event.key==='Enter'){event.preventDefault();this.blur()}" class="w-full px-3 py-1.5 bg-white border border-slate-300 rounded-lg text-sm font-bold"></div>
+<div class="flex items-center gap-2 shrink-0"><label class="text-xs text-amber-800 font-semibold cursor-pointer" title="ভিসা/পাসপোর্ট খাত"><input type="checkbox" ${c.visa?'checked':''} onchange="setCatVisa('${c.id}',this.checked)"> ভিসা</label>
+<span class="text-xs text-slate-500 bg-white border px-2 py-1 rounded-lg">${toBn(state.expenses.filter(e=>e.categoryId===c.id).length)}টি</span>
+<button type="button" onclick="deleteCat('${c.id}')" class="p-1 hover:bg-rose-100 rounded-lg" title="মুছুন">🗑️</button></div></div>`).join('');
+}
+function setCatColor(id,v){const c=state.categories.find(x=>x.id===id);if(c){c.color=safeColor(v);save();renderAll()}}
+function setCatVisa(id,v){const c=state.categories.find(x=>x.id===id);if(c){c.visa=v;save();renderAll()}}
+function setCatName(id,input){
+  const c=state.categories.find(x=>x.id===id),n=input.value.trim();if(!c)return;
+  if(!n){input.value=c.name;return}
+  if(state.categories.some(x=>x.id!==id&&sameName(x.name,n))){toast('⚠️ এই নামে আরেকটি ক্যাটাগরি আছে');input.value=c.name;return}
+  if(n!==c.name){c.name=n;save();renderAll()}
+}
+function deleteCat(id){
+  const c=state.categories.find(x=>x.id===id),n=state.expenses.filter(e=>e.categoryId===id).length;
+  let target=GENERAL.id;
+  if(id===GENERAL.id){const o=state.categories.find(x=>x.id!==id);if(!o)return toast('অন্তত ১টি ক্যাটাগরি থাকতে হবে');target=o.id}
+  const where=target===GENERAL.id?`"${GENERAL.name}"`:`"${getCat(target).name}"`;
+  askConfirm(`"${c.name}" ক্যাটাগরি মুছবেন?`+(n?` এর ${toBn(n)}টি আইটেম ${where} ক্যাটাগরিতে চলে যাবে।`:'')+(c.visa?' এটি ভিসা খাত ছিল, তাই ভিসা কার্ডের হিসাব বদলে যাবে।':''),()=>{
+    if(target===GENERAL.id&&!state.categories.some(x=>x.id===GENERAL.id))state.categories.push({...GENERAL});
+    state.expenses.forEach(e=>{if(e.categoryId===id)e.categoryId=target});
+    state.categories=state.categories.filter(x=>x.id!==id);
+    save();renderCatList();renderAll();toast('ক্যাটাগরি মুছে ফেলা হয়েছে');
+  });
+}
+
+/* সারির ক্যাটাগরি পিকার */
+function openPick(id){
+  const it=state.expenses.find(x=>x.id===id);if(!it)return;state.pickId=id;
+  $('pickTitle').textContent=`খরচ: ${it.desc} (${fmt(it.amount)})`;
+  $('pickList').innerHTML='';
+  state.categories.forEach(c=>{const cur=it.categoryId===c.id,col=safeColor(c.color),b=document.createElement('button');
+    b.type='button';b.style.cssText=cur?`background:${col};color:#fff;border:1px solid ${col}`:badgeStyle(col);
+    b.className='text-xs font-bold px-3 py-1.5 rounded-full hover:scale-105 transition';b.textContent=c.name+(cur?' ✓':'');
+    b.onclick=()=>assignCat(id,c.id);$('pickList').appendChild(b)});
+  $('pName').value='';$('pickModal').classList.remove('hidden');
+}
+function closePick(){state.pickId=null;$('pickModal').classList.add('hidden')}
+function assignCat(rowId,catId){const it=state.expenses.find(x=>x.id===rowId);if(!it)return;it.categoryId=catId;save();renderAll();closePick();toast('ক্যাটাগরি আপডেট হয়েছে')}
+
+/* ---------- রিসেট / এক্সপোর্ট ---------- */
+function resetAll(){
+  state.categories=JSON.parse(JSON.stringify(seed.categories));state.expenses=JSON.parse(JSON.stringify(seed.expenses));
+  state.meta={...seed.meta};state.filter='ALL';$('searchInput').value='';save();renderAll();toast('ডিফল্ট তথ্যে ফিরে যাওয়া হয়েছে');
+}
+function download(content,type,name){const u=URL.createObjectURL(new Blob([content],{type}));const a=document.createElement('a');a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),1000)}
+function exportCSV(){
+  const q=s=>{s=String(s);if(/^[=+\-@]/.test(s))s="'"+s;return '"'+s.replace(/"/g,'""')+'"'};
+  let csv='\uFEFFনং,তারিখ,খরচের বিবরণ,ক্যাটাগরি,পরিমাণ (টাকা)\n';
+  state.expenses.forEach((e,i)=>{csv+=`${i+1},${q(e.date)},${q(e.desc)},${q(getCat(e.categoryId).name)},${e.amount}\n`});
+  csv+=`,,,সর্বমোট,${state.expenses.reduce((s,e)=>s+e.amount,0)}\n`;
+  download(csv,'text/csv;charset=utf-8;','expense_statement.csv');toast('CSV ডাউনলোড শুরু হয়েছে');
+}
+function downloadHTML(){
+  const newSeed={stamp:Date.now(),categories:state.categories,expenses:state.expenses,meta:state.meta};
+  const json=JSON.stringify(newSeed).replace(/</g,'\\u003c');
+  const html=document.documentElement.outerHTML.replace(/(<script id="seedData" type="application\/json">)[\s\S]*?(<\/script>)/,(m,a,b)=>a+json+b);
+  download('<!DOCTYPE html>\n'+html,'text/html;charset=utf-8','updated_expense_statement.html');
+  seed.stamp=newSeed.stamp;save();toast('আপনার ডাটা সহ নতুন HTML ডাউনলোড হয়েছে');
+}
+
+/* ---------- ইভেন্ট ---------- */
+function bind(){
+  [['docBadge','badge'],['docTitle','title'],['docSubtitle','subtitle']].forEach(([id,k])=>{
+    const el=$(id);
+    el.addEventListener('blur',()=>{state.meta[k]=el.textContent.trim()||seed.meta[k];save();renderAll()});
+    el.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();el.blur()}});
+  });
+  $('currencyInput').addEventListener('input',e=>{state.meta.currency=e.target.value.trim()||'৳';save();renderAll()});
+  $('visaToggle').addEventListener('change',e=>{state.meta.includeVisa=e.target.checked;save();renderAll()});
+  $('searchInput').addEventListener('input',renderAll);
+  $('filterSel').addEventListener('change',e=>{state.filter=e.target.value;renderAll()});
+  $('catSummary').addEventListener('click',e=>{const b=e.target.closest('button[data-f]');if(b){state.filter=b.dataset.f;renderAll()}});
+  $('newCat').addEventListener('change',e=>{$('customBox').classList.toggle('hidden',e.target.value!=='__NEW__');if(e.target.value==='__NEW__')$('newCatName').focus()});
+  $('addBtn').addEventListener('click',()=>{const f=$('addForm');f.classList.toggle('hidden');if(!f.classList.contains('hidden'))$('newDate').focus()});
+
+  $('addForm').addEventListener('submit',e=>{
+    e.preventDefault();
+    const date=toBn(toEn($('newDate').value.trim())),desc=$('newDesc').value.trim(),amount=parseAmount($('newAmount').value);
+    let catId=$('newCat').value,customName='';
+    // আগে সব যাচাই, তারপর ক্যাটাগরি তৈরি
+    if(!date||!desc||amount===null||amount===0)return toast('⚠️ সঠিক তারিখ, বিবরণ ও টাকার পরিমাণ লিখুন');
+    if(catId==='__NEW__'){customName=$('newCatName').value.trim();if(!customName){$('newCatName').focus();return toast('⚠️ নতুন ক্যাটাগরির নাম লিখুন')}}
+    if(customName){const r=addCategory(customName,$('newCatColor').value);catId=r.cat.id;if(r.existed)toast(`"${r.cat.name}" ক্যাটাগরি আগে থেকেই ছিল, সেটিই ব্যবহার হয়েছে`)}
+    const id=state.expenses.reduce((m,x)=>Math.max(m,x.id),0)+1;
+    state.expenses.push({id,date,desc,amount,categoryId:catId});
+    e.target.reset();$('customBox').classList.add('hidden');$('addForm').classList.add('hidden');
+    save();renderAll();toast('নতুন খরচ যুক্ত হয়েছে');
+  });
+  $('mColor').addEventListener('input',e=>$('mHex').textContent=e.target.value.toUpperCase());
+  $('catForm').addEventListener('submit',e=>{
+    e.preventDefault();const n=$('mName').value.trim();if(!n)return;
+    const r=addCategory(n,$('mColor').value);$('mName').value='';
+    if(r.existed)toast(`"${r.cat.name}" নামে ক্যাটাগরি আগে থেকেই আছে (কালার বদলাতে তালিকা থেকে কালার বক্সে ক্লিক করুন)`);
+    else toast(`"${n}" ক্যাটাগরি তৈরি হয়েছে`);
+    save();renderCatList();renderAll();
+  });
+  $('pickForm').addEventListener('submit',e=>{
+    e.preventDefault();if(!state.pickId)return;const n=$('pName').value.trim();if(!n)return;
+    const r=addCategory(n,$('pColor').value);assignCat(state.pickId,r.cat.id);
+  });
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'){closePick();closeConfirm();if(!$('catModal').classList.contains('hidden'))closeCatModal()}});
+}
+
+
+/* ---------- প্রিন্ট: সবকিছু A4-এর ১ পৃষ্ঠায় ---------- */
+function fitPrint(){
+  const r=$('printRoot');r.style.zoom='';
+  const rows=getFiltered().length,est=390+rows*30,s=Math.min(1,980/est);
+  if(s<1)r.style.zoom=s.toFixed(3);
+}
+window.addEventListener('beforeprint',fitPrint);
+window.addEventListener('afterprint',()=>{$('printRoot').style.zoom=''});
+
+window.addEventListener('DOMContentLoaded',()=>{
+  load();swatches('sw1','newCatColor');swatches('sw2','mColor','mHex');swatches('sw3','pColor');
+  bind();renderAll();
+});
+</script>
+</body>
+</html>
